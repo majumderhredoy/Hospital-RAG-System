@@ -1,0 +1,16 @@
+# Secret keys - NEVER upload these
+.env
+
+# Virtual environment - too large to upload
+venv/
+
+# AI database files - auto-generated
+vector_store/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/

@@ -1,0 +1,90 @@
+================================================================
+CITY GENERAL HOSPITAL — GENERAL INFORMATION
+================================================================
+
+Hospital Name: City General Hospital
+Established: 2005
+Type: Private Multi-Specialty Hospital
+Accreditation: ISO 9001:2015 Certified
+
+----------------------------------------------------------------
+CONTACT INFORMATION
+----------------------------------------------------------------
+Main Reception: +880-2-111-222-333
+Emergency Hotline: 01711-999000
+Appointment Booking: 01711-888000
+Email: info@citygeneralhospital.com
+Website: www.citygeneralhospital.com
+
+Address:
+123 Medical Street
+Dhanmondi, Dhaka-1205
+Bangladesh
+
+----------------------------------------------------------------
+DEPARTMENTS AVAILABLE
+----------------------------------------------------------------
+1. Cardiology
+2. Neurology
+3. Orthopedics
+4. Gynecology & Obstetrics
+5. Pediatrics
+6. Diabetes & Endocrinology
+7. General Surgery
+8. ENT (Ear, Nose & Throat)
+9. Ophthalmology (Eye)
+10. Dermatology (Skin)
+11. Psychiatry & Mental Health
+12. Urology
+13. Gastroenterology
+14. Pulmonology (Chest & Lung)
+15. Oncology (Cancer)
+
+----------------------------------------------------------------
+HOW TO BOOK AN APPOINTMENT
+----------------------------------------------------------------
+Option 1: Call our appointment desk: 01711-888000
+Option 2: Visit reception at Ground Floor
+Option 3: Ask this AI assistant for doctor availability
+
+Appointment booking hours: 8:00 AM – 8:00 PM
+Walk-in patients are also welcome subject to doctor availability.
+
+----------------------------------------------------------------
+INSURANCE & PAYMENT
+----------------------------------------------------------------
+Accepted Insurance: Pragati Insurance, Green Delta, MetLife, Guardian
+Payment Methods: Cash, Card, bKash, Nagad, Rocket
+Billing Counter: Ground Floor, open 7:00 AM – 9:00 PM
+
+----------------------------------------------------------------
+VISITOR POLICY
+----------------------------------------------------------------
+- Visiting Hours: 4:00 PM – 7:00 PM daily
+- Maximum 2 visitors per patient at a time
+- Children under 12 not allowed in ICU/CCU
+- Masks required in all patient areas
+```
+
+Save with `Ctrl + S`
+
+---
+
+### ✅ Step 4 is COMPLETE when you have:
+
+- [ ] `documents/doctors/doctors_profile.txt` ✅
+- [ ] `documents/services/hospital_services.txt` ✅
+- [ ] `documents/general/hospital_info.txt` ✅
+
+---
+
+Your folder should now look like:
+```
+hospital-rag-system/
+├── documents/
+│   ├── doctors/
+│   │   └── doctors_profile.txt ✅
+│   ├── services/
+│   │   └── hospital_services.txt ✅
+│   └── general/
+│       └── hospital_info.txt ✅

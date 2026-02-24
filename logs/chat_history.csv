@@ -1,0 +1,21 @@
+timestamp,question,answer_preview,was_emergency,was_sensitive,sources,response_type
+2026-02-18 16:22:22,Is there any doctor?,"I'm sorry, I encountered a technical issue. Please try again in a moment.
+
+If you need immediate ass...",False,False,,ERROR
+2026-02-18 16:22:25,Is there any doctor?,"I'm sorry, I encountered a technical issue. Please try again in a moment.
+
+If you need immediate ass...",False,False,,ERROR
+2026-02-18 16:23:26,is there any cardiologiest?,"I'm sorry, I encountered a technical issue. Please try again in a moment.
+
+If you need immediate ass...",False,False,,ERROR
+2026-02-18 17:00:43,Patient have serious chest pain. what can I do?,"🚨 **EMERGENCY DETECTED!**
+
+Please call our **Emergency Hotline IMMEDIATELY:**
+
+📞 **01711-999000** (2...",True,False,,EMERGENCY
+2026-02-24 13:18:15,Test & service pricing?,"I'm sorry, I encountered a technical issue. Please try again in a moment.
+
+If you need immediate ass...",False,False,,ERROR
+2026-02-24 13:18:39,what is the doctor schedule?,"I'm sorry, I encountered a technical issue. Please try again in a moment.
+
+If you need immediate ass...",False,False,,ERROR

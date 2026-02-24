@@ -1,0 +1,123 @@
+================================================================
+CITY GENERAL HOSPITAL — DOCTOR PROFILES & APPOINTMENT SCHEDULE
+================================================================
+Last Updated: February 2026
+
+----------------------------------------------------------------
+CARDIOLOGY DEPARTMENT
+----------------------------------------------------------------
+
+Doctor Name: Dr. Ahmed Rahman
+Designation: Senior Cardiologist & Head of Cardiology
+Qualification: MBBS, MD (Cardiology), FACC
+Experience: 18 years
+Specialization: Heart disease, ECG, Echocardiography, Angioplasty
+
+Appointment Schedule:
+- Saturday:  10:00 AM – 2:00 PM
+- Sunday:    10:00 AM – 2:00 PM
+- Monday:    3:00 PM  – 7:00 PM
+- Wednesday: 3:00 PM  – 7:00 PM
+- Friday:    OFF (No appointments)
+
+Consultation Fee: 1000 BDT
+Chamber: Room 101, 1st Floor
+Appointment Contact: 01711-111001
+
+----------------------------------------------------------------
+
+Doctor Name: Dr. Fatema Khanam
+Designation: Cardiologist
+Qualification: MBBS, MD (Cardiology)
+Experience: 10 years
+Specialization: Pediatric cardiology, Heart failure, Hypertension
+
+Appointment Schedule:
+- Sunday:    9:00 AM  – 1:00 PM
+- Tuesday:   9:00 AM  – 1:00 PM
+- Thursday:  9:00 AM  – 1:00 PM
+- Saturday:  3:00 PM  – 6:00 PM
+
+Consultation Fee: 800 BDT
+Chamber: Room 102, 1st Floor
+Appointment Contact: 01711-111002
+
+----------------------------------------------------------------
+NEUROLOGY DEPARTMENT
+----------------------------------------------------------------
+
+Doctor Name: Dr. Karim Hossain
+Designation: Senior Neurologist
+Qualification: MBBS, MD (Neurology), Fellowship (India)
+Experience: 15 years
+Specialization: Stroke, Epilepsy, Migraine, Brain tumor
+
+Appointment Schedule:
+- Saturday:  9:00 AM  – 1:00 PM
+- Monday:    9:00 AM  – 1:00 PM
+- Wednesday: 9:00 AM  – 1:00 PM
+- Thursday:  3:00 PM  – 7:00 PM
+
+Consultation Fee: 1200 BDT
+Chamber: Room 201, 2nd Floor
+Appointment Contact: 01711-111003
+
+----------------------------------------------------------------
+ORTHOPEDICS DEPARTMENT
+----------------------------------------------------------------
+
+Doctor Name: Dr. Nasreen Sultana
+Designation: Orthopedic Surgeon
+Qualification: MBBS, MS (Orthopedics)
+Experience: 12 years
+Specialization: Bone fracture, Joint replacement, Spine surgery
+
+Appointment Schedule:
+- Sunday:    10:00 AM – 2:00 PM
+- Tuesday:   10:00 AM – 2:00 PM
+- Thursday:  10:00 AM – 2:00 PM
+
+Consultation Fee: 900 BDT
+Chamber: Room 301, 3rd Floor
+Appointment Contact: 01711-111004
+
+----------------------------------------------------------------
+GYNECOLOGY DEPARTMENT
+----------------------------------------------------------------
+
+Doctor Name: Dr. Rokeya Begum
+Designation: Senior Gynecologist & Obstetrician
+Qualification: MBBS, FCPS (Gynecology)
+Experience: 20 years
+Specialization: Pregnancy care, Normal & C-section delivery, Infertility
+
+Appointment Schedule:
+- Saturday:  8:00 AM  – 12:00 PM
+- Sunday:    8:00 AM  – 12:00 PM
+- Monday:    8:00 AM  – 12:00 PM
+- Wednesday: 3:00 PM  – 6:00 PM
+- Thursday:  3:00 PM  – 6:00 PM
+
+Consultation Fee: 1000 BDT
+Chamber: Room 401, 4th Floor
+Appointment Contact: 01711-111005
+
+----------------------------------------------------------------
+DIABETES & ENDOCRINOLOGY DEPARTMENT
+----------------------------------------------------------------
+
+Doctor Name: Dr. Shahidul Islam
+Designation: Endocrinologist
+Qualification: MBBS, MD (Endocrinology)
+Experience: 9 years
+Specialization: Diabetes management, Thyroid disorders, Hormonal issues
+
+Appointment Schedule:
+- Monday:    10:00 AM – 2:00 PM
+- Tuesday:   10:00 AM – 2:00 PM
+- Thursday:  3:00 PM  – 7:00 PM
+- Saturday:  3:00 PM  – 6:00 PM
+
+Consultation Fee: 800 BDT
+Chamber: Room 205, 2nd Floor
+Appointment Contact: 01711-111006
